@@ -1,0 +1,152 @@
+# Candidate Profile
+
+Verified facts for Juan Guillermo Hedderich. Only claims supported here may appear in application documents.
+
+## Identity and contact
+
+- Name: Juan Guillermo Hedderich
+- Location: Berlin, Germany
+- Citizenship and work status: EU citizen (Italian passport)
+- Email: hedderich.dev@gmail.com
+- Phone: +49 16095109681
+- LinkedIn: https://www.linkedin.com/in/juan-hedderich-00778825b/
+- GitHub: https://github.com/jghedderich
+- Portfolio: https://juan-hedderich.netlify.app/
+- Languages: Spanish (native), English (C1), German (A2)
+
+## Professional summary
+
+Frontend-first engineer with 3+ years of experience and two years of freelance work spanning UI, system design, deployment, and backend integration. Strongest in TypeScript ecosystems (React, Next.js, Angular, Astro), product-minded interface work, and shipping end-to-end features in startup-style environments. Comfortable across the stack when needed, but career depth is in frontend engineering, usability, and turning designs into production code. Not a professional graphic designer; designs with Excalidraw and whiteboarding tools, and uses Figma mainly to translate design into code.
+
+## Career positioning
+
+- **Primary strength:** Frontend engineering with strong UI/UX judgment
+- **Secondary strength:** Full-stack delivery in small teams and freelance contexts
+- **Operating style:** Takes ownership beyond coding — UI decisions, system design, deployment, traffic issues, caching, and production fixes
+- **Backend stance:** Can build and integrate APIs and services, but backend has never been the main focus of the career
+
+## Experience
+
+### Software Engineer (Freelance) — Inmobiliaria Terepaima
+
+September 2025 – Present
+
+- Built a central web administration portal and custom API integration layers from scratch.
+- Streamlined workflows and increased overall team operational speed by 50%.
+- Translated raw datasets and internal workflows into polished UI components.
+- Reduced iterative feature implementation times by 30%.
+- **Stack:** Angular, TypeScript, DaisyUI, Tailwind CSS, Nest.js, Karma, TanStack Query, GitHub Actions
+
+### Software Engineer (Freelance) — Agrotendencia / Agroshow
+
+February 2025 – August 2025
+
+- Led the frontend redesign and data-layer refactoring of a directory platform.
+- Optimized search interfaces and visual filtering structures, reducing page-load latency by 80% on heavy client-side datasets.
+- Rebuilt critical web layouts and improved information hierarchy.
+- Reduced platform hosting infrastructure costs by 90%.
+- Integrated graduation thesis work into the Agroshow application.
+- **Stack:** Vite, Astro, TanStack Query, TanStack Router, shadcn, Tailwind CSS, Vitest, Playwright, Zod, Node.js, Nest.js, MongoDB, Python, FastAPI, LangChain, Cloudflare Workers, AWS ECS, Cloudflare Vectorize, Cloudflare Workers AI
+
+### Frontend Engineer — Avilatek
+
+June 2023 – January 2025
+
+- Worked with designers and product managers on production e-commerce layouts and data-rich B2B dashboards.
+- Increased direct active-user engagement metrics by 25%.
+- Implemented unit and integration testing across shared component libraries.
+- Reduced interface bugs by 40%.
+- **Stack:** Next.js, TypeScript, Tailwind CSS, Playwright, Vitest
+
+## Projects
+
+### Multi-tenant RAG Conversational Agent — Graduation Thesis (built into Agroshow)
+
+2024 – 2025
+
+- Built a multi-tenant retrieval-augmented generation application integrated into the Agroshow platform.
+- Used FastAPI, LangChain, MongoDB, Cloudflare Vectorize, and Cloudflare Workers AI.
+- Created UI components for monitoring agent accuracy across more than 5,000 data points.
+- Architected a human-in-the-loop delegation dashboard for operators to oversee AI decisions and manage workflows.
+- **Stack:** Python, FastAPI, LangChain, MongoDB, Cloudflare Vectorize, Cloudflare Workers, Cloudflare Workers AI, plus the Agroshow frontend stack above
+
+## Education
+
+### B.S. in Computer Engineering — Universidad Católica Andrés Bello (UCAB)
+
+Graduated 2025 · Caracas, Venezuela
+
+- Specialization: Software Development
+- Graduation thesis: Multi-tenant RAG Conversational Agent (integrated into Agroshow)
+
+### High School Diploma in Sciences — Colegio San Ignacio de Loyola
+
+Graduated 2020 · Caracas, Venezuela
+
+## UI/UX and design approach
+
+- Values usability, clarity, and product thinking as a frontend engineer.
+- Uses Excalidraw and whiteboarding tools for quick interface exploration.
+- Uses Figma mainly to translate design into code, not as a primary design craft.
+- Has made UI and system design decisions independently during freelance work.
+- Not a professional visual designer; strength is engineering judgment applied to interfaces.
+
+## Skills with project evidence
+
+### Frontend
+
+- **TypeScript / JavaScript:** Used across Avilatek, Terepaima, and Agroshow
+- **React ecosystem:** Next.js at Avilatek
+- **Angular:** Terepaima administration portal
+- **Astro / Vite:** Agroshow frontend rebuild
+- **Tailwind CSS:** Avilatek, Agroshow, Terepaima
+- **shadcn / DaisyUI:** Agroshow and Terepaima component systems
+- **TanStack Query / Router:** Agroshow and Terepaima
+- **Zod:** Agroshow validation layer
+
+### Backend and data
+
+- **Node.js / Nest.js:** Agroshow and Terepaima
+- **Python / FastAPI / LangChain:** RAG thesis and Agroshow AI features
+- **MongoDB:** RAG thesis and Agroshow
+- **REST API integration:** Terepaima custom API layers
+
+### Infrastructure and delivery
+
+- **Cloudflare Workers / Vectorize / Workers AI:** RAG thesis and Agroshow
+- **AWS ECS:** Agroshow deployment
+- **GitHub Actions:** Terepaima CI/CD
+- **Deployment, caching, and production troubleshooting:** Freelance ownership across client projects
+
+### Testing
+
+- **Playwright / Vitest:** Avilatek and Agroshow
+- **Karma:** Terepaima
+
+### Product and design
+
+- **UI/UX judgment:** Administration portals, dashboards, search interfaces, AI operator UIs
+- **System design:** Freelance projects required end-to-end technical decisions beyond implementation
+
+## Declared but lightly evidenced skills
+
+Listed on the CV or implied by stack breadth, but not yet backed by detailed project write-ups in this profile:
+
+- PostgreSQL
+- Docker
+- Jest (separate from Vitest/Playwright usage above)
+- Component library authorship beyond the named UI kits
+
+## Interests
+
+- Swimming
+- Cooking
+- Playing music
+
+## Source-of-truth rules
+
+- Only claims supported in this file may appear in application documents.
+- Frontend is the primary career identity; backend and infrastructure claims must stay proportional to actual project evidence.
+- Do not present Juan as a professional graphic designer.
+- Reframe verified experience for relevance, but never upgrade proficiency or invent results.
+- If a job requirement is unsupported, report it as a gap rather than adding it to the CV.
