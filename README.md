@@ -1,14 +1,19 @@
 # Job Application Pipeline
 
-A local Cursor workflow that evaluates a pasted job post and, when the match score is at least 7, creates a tailored CV and cover letter as reviewed, compiled, ATS-checked PDFs.
+A local Cursor workflow that evaluates a pasted job post and, when the match score is at least 7, automatically creates a tailored CV and cover letter as compiled, ATS-checked PDFs.
 
 ## Workflow
 
 1. Populate the Markdown files in `profile/`.
 2. Add the canonical CV template and its dependencies under `templates/`.
 3. In Cursor Agent chat, write `apply:` followed by the full job post.
-4. Review the match score and red flags.
-5. If the score is at least 7, approve document generation when prompted.
+4. If the score is at least 7, CV and cover letter PDFs are generated automatically.
+5. Use `apply review:` instead when you want an independent reviewer subagent before compilation.
+
+| Invocation | Review subagent | Generates on score ≥ 7 |
+|------------|-----------------|------------------------|
+| `apply:` | No | Yes, automatically |
+| `apply review:` | Yes | Yes, automatically |
 
 Each generated application lives under `applications/<company>_<role>/` with:
 

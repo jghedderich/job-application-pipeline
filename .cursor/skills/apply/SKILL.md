@@ -1,11 +1,22 @@
 ---
 name: apply
-description: Evaluates a pasted job post against the local candidate profile and target, then conditionally creates, reviews, compiles, and ATS-checks tailored CV and cover-letter PDFs. Use when the user starts a message with "apply:" followed by a full job post, or explicitly asks to generate an application from pasted job text.
+description: Evaluates a pasted job post against the local candidate profile and target, then conditionally creates, compiles, and ATS-checks tailored CV and cover-letter PDFs. Use when the user starts a message with "apply:" or "apply review:" followed by a full job post, or explicitly asks to generate an application from pasted job text.
 ---
 
 # Tailored Job Application
 
 Run this workflow in order. Never generate application files before the gate passes or the user explicitly overrides it.
+
+## Invocation modes
+
+Detect the prefix at the start of the user message:
+
+| Prefix | Review subagent | Generation on score ≥ 7 |
+|--------|-----------------|-------------------------|
+| `apply:` | No | Automatic — continue without asking |
+| `apply review:` | Yes (Step 5) | Automatic — continue without asking |
+
+Strip the prefix before parsing the job post. Both modes share the same gate, drafting, compile, and delivery steps.
 
 ## Source files
 
@@ -26,12 +37,12 @@ Do not proceed if profile placeholders remain material to the evaluation, or if 
 - Reframe and reorder verified evidence for relevance.
 - Keep unsupported requirements visible as gaps; never keyword-stuff.
 - Write all documents in English.
-- Do not create an application folder before gate approval.
+- Do not create an application folder before the gate passes or is overridden.
 - Preserve the canonical template's class, geometry, fonts, header, and visual language.
 
 ## Step 1: Parse the job post
 
-Use the full text after `apply:`. Extract:
+Use the full text after `apply:` or `apply review:`. Extract:
 
 - Company
 - Role title
@@ -58,18 +69,18 @@ Apply `profile/evaluation.md` exactly:
 ### Gate behavior
 
 - If score is below 7.0: stop. Create no files. Say that `generate anyway` is available as an explicit override.
-- If score is at least 7.0: ask whether to proceed with drafting and compilation. Create no files until the user approves.
+- If score is at least 7.0: continue immediately to Step 3. Do not ask for approval.
 - If the user says `generate anyway` after a failed gate, restate that this is an override and continue.
 
 ## Step 3: Create the application
 
-After approval or override:
+After the gate passes or is overridden:
 
 1. Create a safe lowercase slug from `<company>_<role>` using ASCII letters, digits, hyphens, and underscores only.
 2. If `applications/<slug>/` already exists, append the current date; never overwrite an existing application.
 3. Create the application folder.
 4. Write the exact input to `job.txt`.
-5. Write the evaluation to `eval.md`, including whether the gate passed or was overridden.
+5. Write the evaluation to `eval.md`, including whether the gate passed or was overridden, and which invocation mode was used (`apply` or `apply review`).
 
 ## Step 4: Draft
 
@@ -87,11 +98,13 @@ Requirements:
 - Keep the CV's established page limit.
 - Make the cover letter visually match the CV's fonts and header.
 - Keep the cover letter to one page.
-- Retain exact draft texts in context for reviewer dispatch.
+- If `apply review:` was used, retain exact draft texts in context for reviewer dispatch.
 
-## Step 5: Independent review
+## Step 5: Independent review (apply review: only)
 
-Spawn one fresh-context general-purpose reviewer subagent. Pass inline:
+Skip this step entirely when the user invoked `apply:`.
+
+When the user invoked `apply review:`, spawn one fresh-context general-purpose reviewer subagent. Pass inline:
 
 - Parsed job post
 - Evaluation and red flags
@@ -197,9 +210,10 @@ Confirm that these final artifacts exist:
 Report:
 
 - Match score and whether the gate passed or was overridden
+- Invocation mode used (`apply` or `apply review`)
 - Red flags
 - Three to five key tailoring decisions
-- Reviewer improvements applied
+- Reviewer improvements applied (only when `apply review:` was used; otherwise omit)
 - ATS result and honest remaining gaps
 - Links/paths to both PDFs
 
