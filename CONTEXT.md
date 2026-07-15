@@ -47,3 +47,33 @@ _Avoid_: Writer
 **Reviewer**:
 A fresh-context agent role that critiques drafts for targeting, evidence, omissions, and tone without inventing candidate claims.
 _Avoid_: Editor, critic
+
+## Discovery and tracking
+
+**Discovery**:
+The activity of finding fresh job posts on external job boards and recording the promising ones for later consideration.
+_Avoid_: Scraping, crawling
+
+**Search**:
+One invocation of Discovery for a set of queries, producing recommended jobs.
+_Avoid_: Scrape, crawl
+
+**Fit read**:
+The cheap high/medium/low relevance signal assigned to a job during Discovery from its snippet. Distinct from the Match score, which is the gate's full 0–10 evaluation.
+_Avoid_: Fit score, rating
+
+**Recommended job**:
+A discovered job that passed the fit read and is presented as worth considering, but has not yet been applied to or dismissed.
+_Avoid_: Lead, suggestion, hit
+
+**Applied job**:
+A job the candidate has marked as applied to. Applied jobs are excluded from future Discovery.
+_Avoid_: Submitted job
+
+**Dismissed job**:
+A recommended job the candidate has rejected. Dismissed jobs are hidden and excluded from future Discovery.
+_Avoid_: Skipped, ignored, archived
+
+**Dashboard**:
+The local web app that displays recommended and applied jobs and lets the candidate mark a job applied or dismissed.
+_Avoid_: UI, tracker app, portal

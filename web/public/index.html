@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Job Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Job Dashboard</h1>
+      <p class="sub">Recommended jobs come from <code>search:</code> in Cursor. Applied &amp; dismissed jobs are remembered so they never come back. Already applied before the dashboard? Run <code>node scrapers/import-applied.mjs</code>.</p>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab" data-tab="recommended">Recommended <span class="count" id="count-recommended">0</span></button>
+      <button class="tab" data-tab="applied">Applied <span class="count" id="count-applied">0</span></button>
+      <button class="tab" data-tab="dismissed">Dismissed <span class="count" id="count-dismissed">0</span></button>
+    </nav>
+
+    <main id="list"></main>
+
+    <template id="card-tpl">
+      <article class="card">
+        <div class="fit"></div>
+        <div class="body">
+          <h2 class="title"></h2>
+          <p class="meta"></p>
+          <p class="reason"></p>
+        </div>
+        <div class="actions"></div>
+      </article>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
