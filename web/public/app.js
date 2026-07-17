@@ -7,6 +7,29 @@ async function load() {
   render();
 }
 
+let toastTimer;
+
+const TOAST_ICONS = {
+  applied:
+    '<svg class="toast-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm3.03 4.72-3.5 3.5a.75.75 0 0 1-1.06 0l-1.5-1.5a.75.75 0 1 1 1.06-1.06L7 7.94l2.97-2.97a.75.75 0 0 1 1.06 1.06z"/></svg>',
+  dismissed:
+    '<svg class="toast-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM5.47 5.47a.75.75 0 0 1 1.06 0L8 6.94l1.47-1.47a.75.75 0 1 1 1.06 1.06L9.06 8l1.47 1.47a.75.75 0 1 1-1.06 1.06L8 9.06l-1.47 1.47a.75.75 0 0 1-1.06-1.06L6.94 8 5.47 6.53a.75.75 0 0 1 0-1.06z"/></svg>',
+};
+
+function showToast(message, kind) {
+  let el = document.getElementById("toast");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "toast";
+    el.setAttribute("role", "status");
+    document.body.appendChild(el);
+  }
+  el.className = `toast toast-${kind} show`;
+  el.innerHTML = `${TOAST_ICONS[kind] || ""}<span>${message}</span>`;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 2500);
+}
+
 async function setStatus(id, status) {
   await fetch(`/api/jobs/${encodeURIComponent(id)}/status`, {
     method: "POST",
@@ -19,6 +42,8 @@ async function setStatus(id, status) {
     if (status === "applied") job.appliedAt = new Date().toISOString().slice(0, 10);
   }
   render();
+  if (status === "applied") showToast("Marked as applied", "applied");
+  else if (status === "dismissed") showToast("Dismissed", "dismissed");
 }
 
 function byStatus(status) {
@@ -59,10 +84,7 @@ function card(job) {
 
   const actions = tpl.querySelector(".actions");
   if (job.status === "recommended") {
-    actions.appendChild(mkBtn("Apply →", "act apply", () => {
-      if (job.url) window.open(job.url, "_blank", "noopener");
-      setStatus(job.id, "applied");
-    }));
+    actions.appendChild(mkBtn("Mark as applied", "act apply", () => setStatus(job.id, "applied")));
     actions.appendChild(mkBtn("Dismiss", "act dismiss", () => setStatus(job.id, "dismissed")));
   } else if (job.status === "applied") {
     actions.appendChild(mkBtn("Undo", "act", () => setStatus(job.id, "recommended")));
@@ -94,6 +116,10 @@ function render() {
   const jobs = byStatus(state.tab).sort((a, b) =>
     state.tab === "recommended" ? fitRank(a) - fitRank(b) : 0,
   );
+
+  const n = jobs.length;
+  document.getElementById("results-count").textContent =
+    n === 1 ? "1 result" : `${n} results`;
 
   if (jobs.length === 0) {
     const empty = document.createElement("p");

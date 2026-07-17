@@ -63,7 +63,7 @@ The cheap high/medium/low relevance signal assigned to a job during Discovery fr
 _Avoid_: Fit score, rating
 
 **Recommended job**:
-A discovered job that passed the fit read and is presented as worth considering, but has not yet been applied to or dismissed.
+A discovered job that passed the fit read and is presented as worth considering, but has not yet been applied to, dismissed, or closed.
 _Avoid_: Lead, suggestion, hit
 
 **Applied job**:
@@ -71,9 +71,13 @@ A job the candidate has marked as applied to. Applied jobs are excluded from fut
 _Avoid_: Submitted job
 
 **Dismissed job**:
-A recommended job the candidate has rejected. Dismissed jobs are hidden and excluded from future Discovery.
+A recommended job the candidate has rejected as uninteresting or a poor fit. Dismissed jobs are hidden and excluded from future Discovery.
 _Avoid_: Skipped, ignored, archived
 
+**Closed job**:
+A recommended job whose posting is no longer open (filled, removed, or expired). Closed is a fact about the listing, not a judgment about fit. Closed jobs are hidden and excluded from future Discovery.
+_Avoid_: Expired job, Unlisted job, Dead job
+
 **Dashboard**:
-The local web app that displays recommended and applied jobs and lets the candidate mark a job applied or dismissed.
+The local web app that displays recommended and applied jobs and lets the candidate mark a job applied, dismissed, or closed.
 _Avoid_: UI, tracker app, portal
