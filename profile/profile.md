@@ -51,8 +51,12 @@ February 2025 – August 2025
 - Optimized search interfaces and visual filtering structures, reducing page-load latency by 80% on heavy client-side datasets.
 - Rebuilt critical web layouts and improved information hierarchy.
 - Reduced platform hosting infrastructure costs by 90%.
+- Built metrics and analytics dashboards for product usage and performance tracking.
+- Integrated analytics tooling (Google Analytics, Meta Pixel, Microsoft Clarity) into the platform.
+- Applied accessibility practices learned during the project to improve usability for a non-technical user base (primarily older farmers).
+- Gathered feedback directly from non-technical users to refine workflows, layouts, and feature priorities.
 - Integrated graduation thesis work into the Agroshow application.
-- **Stack:** Vite, Astro, TanStack Query, TanStack Router, shadcn, Tailwind CSS, Vitest, Playwright, Zod, Node.js, Nest.js, MongoDB, Python, FastAPI, LangChain, Cloudflare Workers, AWS ECS, Cloudflare Vectorize, Cloudflare Workers AI
+- **Stack:** Vite, Astro, TanStack Query, TanStack Router, shadcn, Tailwind CSS, Vitest, Playwright, Zod, Node.js, Nest.js, MongoDB, Python, FastAPI, LangChain, Cloudflare Workers, AWS ECS, Cloudflare Vectorize, Cloudflare Workers AI, Google Analytics, Meta Pixel, Microsoft Clarity
 
 
 
@@ -94,6 +98,7 @@ Graduated 2025 · Caracas, Venezuela
 
 - Specialization: Software Development
 - Graduation thesis: Multi-tenant RAG Conversational Agent (integrated into Agroshow)
+- Used PostgreSQL in university coursework and project work
 
 
 
@@ -133,6 +138,7 @@ Graduated 2020 · Caracas, Venezuela
 - **Node.js / Nest.js:** Agroshow and Terepaima
 - **Python / FastAPI / LangChain:** RAG thesis and Agroshow AI features
 - **MongoDB:** RAG thesis and Agroshow
+- **PostgreSQL:** University coursework and project work
 - **GraphQL:** Avilatek
 - **REST API integration:** Terepaima custom API layers
 
@@ -158,6 +164,9 @@ Graduated 2020 · Caracas, Venezuela
 
 - **UI/UX judgment:** Administration portals, dashboards, search interfaces, AI operator UIs
 - **System design:** Freelance projects required end-to-end technical decisions beyond implementation
+- **Accessibility:** Applied during Agroshow to support a non-technical user base
+- **Analytics and reporting:** Google Analytics, Meta Pixel, Microsoft Clarity, and metrics dashboards at Agroshow
+- **Non-technical user collaboration:** Gathered feedback from Agroshow users (primarily older farmers) to shape product decisions
 
 
 
@@ -165,10 +174,10 @@ Graduated 2020 · Caracas, Venezuela
 
 Listed on the CV or implied by stack breadth, but not yet backed by detailed project write-ups in this profile:
 
-- PostgreSQL
 - Docker
 - Jest (separate from Vitest/Playwright usage above)
 - Component library authorship beyond the named UI kits
+- Authentication and permissions systems (validation and workflow tooling are evidenced; dedicated auth/RBAC work is not yet documented here)
 
 
 
