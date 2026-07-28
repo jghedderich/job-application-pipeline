@@ -7,22 +7,23 @@ Verified facts for Juan Guillermo Hedderich. Only claims supported here may appe
 - Name: Juan Guillermo Hedderich
 - Location: Berlin, Germany
 - Citizenship and work status: EU citizen (Italian passport)
-- Email: [hedderich.dev@gmail.com](mailto:hedderich.dev@gmail.com)
+- Email: [hi@juanhedderich.com](mailto:hi@juanhedderich.com)
 - Phone: +49 16095109681
-- LinkedIn: [https://www.linkedin.com/in/juan-hedderich-00778825b/](https://www.linkedin.com/in/juan-hedderich-00778825b/)
+- LinkedIn: [https://www.linkedin.com/in/juanhedderich/](https://www.linkedin.com/in/juanhedderich/)
 - GitHub: [https://github.com/jghedderich](https://github.com/jghedderich)
-- Portfolio: [https://juan-hedderich.netlify.app/](https://juan-hedderich.netlify.app/)
+- Portfolio: [https://juanhedderich.com](https://juanhedderich.com)
 - Languages: Spanish (native), English (C1), German (A2)
 
 ## Professional summary
 
-Frontend-first engineer with 3+ years of experience and two years of freelance work spanning UI, system design, deployment, and backend integration. Strongest in TypeScript ecosystems (React, Next.js, Angular, Astro), product-minded interface work, and shipping end-to-end features in startup-style environments. Comfortable across the stack when needed, but career depth is in frontend engineering, usability, and turning designs into production code. Not a professional graphic designer; designs with Excalidraw and whiteboarding tools, and uses Figma mainly to translate design into code.
+Frontend-first engineer with 3+ years of experience and two years of freelance work spanning UI, system design, deployment, and backend integration. Strongest in TypeScript ecosystems (React, Next.js, Angular, Astro), product-minded interface work, and shipping end-to-end features in startup-style environments. Comfortable across the stack when needed, but career depth is in frontend engineering, usability, and turning designs into production code. Uses AI coding tools as a core daily workflow to accelerate implementation, explore options, and validate output before shipping. Not a professional graphic designer; designs with Excalidraw and whiteboarding tools, and uses Figma mainly to translate design into code.
 
 ## Career positioning
 
 - **Primary strength:** Frontend engineering with strong UI/UX judgment
 - **Secondary strength:** Full-stack delivery in small teams and freelance contexts
 - **Operating style:** Takes ownership beyond coding — UI decisions, system design, deployment, traffic issues, caching, and production fixes
+- **AI-assisted development:** Uses AI coding tools as a core daily workflow; evaluates, improves, and validates AI-generated solutions before merging or shipping
 - **Backend stance:** Can build and integrate APIs and services, but backend has never been the main focus of the career
 
 
@@ -157,6 +158,12 @@ Graduated 2020 · Caracas, Venezuela
 
 - **Playwright / Vitest:** Avilatek and Agroshow
 - **Karma:** Terepaima
+
+
+
+### Workflow and tooling
+
+- **AI coding tools:** Core daily development workflow across freelance and personal engineering work; used to accelerate implementation while reviewing, correcting, and validating generated code before shipping
 
 
 
