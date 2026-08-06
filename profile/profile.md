@@ -6,6 +6,7 @@ Verified facts for Juan Guillermo Hedderich. Only claims supported here may appe
 
 - Name: Juan Guillermo Hedderich
 - Location: Berlin, Germany
+- Relocation: Open to roles anywhere in Europe; ready to relocate at short notice
 - Citizenship and work status: EU citizen (Italian passport)
 - Email: [hi@juanhedderich.com](mailto:hi@juanhedderich.com)
 - Phone: +49 16095109681
@@ -16,7 +17,7 @@ Verified facts for Juan Guillermo Hedderich. Only claims supported here may appe
 
 ## Professional summary
 
-Frontend-first engineer with 3+ years of experience and two years of freelance work spanning UI, system design, deployment, and backend integration. Strongest in TypeScript ecosystems (React, Next.js, Angular, Astro), product-minded interface work, and shipping end-to-end features in startup-style environments. Comfortable across the stack when needed, but career depth is in frontend engineering, usability, and turning designs into production code. Uses AI coding tools as a core daily workflow to accelerate implementation, explore options, and validate output before shipping. Not a professional graphic designer; designs with Excalidraw and whiteboarding tools, and uses Figma mainly to translate design into code.
+Frontend-first engineer with 3+ years of experience and two years of freelance work spanning UI, system design, deployment, and backend integration. Strongest in TypeScript ecosystems (React, Next.js, Angular, Astro), product-minded interface work, and shipping end-to-end features in startup-style environments. Comfortable across the stack when needed, but career depth is in frontend engineering, usability, and turning designs into production code. Uses AI coding tools as a core daily workflow to accelerate implementation, explore options, and validate output before shipping. Based in Berlin and open to relocating anywhere in Europe at short notice. Not a professional graphic designer; designs with Excalidraw and whiteboarding tools, and uses Figma mainly to translate design into code.
 
 ## Career positioning
 
@@ -40,7 +41,9 @@ September 2025 – Present
 - Streamlined workflows and increased overall team operational speed by 50%.
 - Translated raw datasets and internal workflows into polished UI components.
 - Reduced iterative feature implementation times by 30%.
-- **Stack:** Angular, TypeScript, DaisyUI, Tailwind CSS, Nest.js, Karma, TanStack Query, GitHub Actions
+- Optimized PDF invoice generation and delivery by replacing sequential browser-based rendering with react-pdf (native HTML-to-PDF), work queues for parallel processing and retries, and AWS SES for email delivery.
+- Cut invoice email costs from about $100/month to $0.16/month, reduced server load, and improved delivery time from hours in peak cases to seconds.
+- **Stack:** Angular, TypeScript, DaisyUI, Tailwind CSS, Nest.js, Karma, TanStack Query, react-pdf, AWS SES, GitHub Actions
 
 
 
@@ -54,10 +57,11 @@ February 2025 – August 2025
 - Reduced platform hosting infrastructure costs by 90%.
 - Built metrics and analytics dashboards for product usage and performance tracking.
 - Integrated analytics tooling (Google Analytics, Meta Pixel, Microsoft Clarity) into the platform.
+- Used Mapbox for company location management on the platform.
 - Applied accessibility practices learned during the project to improve usability for a non-technical user base (primarily older farmers).
 - Gathered feedback directly from non-technical users to refine workflows, layouts, and feature priorities.
 - Integrated graduation thesis work into the Agroshow application.
-- **Stack:** Vite, Astro, TanStack Query, TanStack Router, shadcn, Tailwind CSS, Vitest, Playwright, Zod, Node.js, Nest.js, MongoDB, Python, FastAPI, LangChain, Cloudflare Workers, AWS ECS, Cloudflare Vectorize, Cloudflare Workers AI, Google Analytics, Meta Pixel, Microsoft Clarity
+- **Stack:** Vite, Astro, TanStack Query, TanStack Router, shadcn, Tailwind CSS, Vitest, Playwright, Zod, Node.js, Nest.js, MongoDB, Python, FastAPI, LangChain, Cloudflare Workers, AWS ECS, Cloudflare Vectorize, Cloudflare Workers AI, Mapbox, Google Analytics, Meta Pixel, Microsoft Clarity
 
 
 
@@ -100,6 +104,9 @@ Graduated 2025 · Caracas, Venezuela
 - Specialization: Software Development
 - Graduation thesis: Multi-tenant RAG Conversational Agent (integrated into Agroshow)
 - Used PostgreSQL in university coursework and project work
+- Used the Google Maps API in a college project for geospatial/map features
+- Used Redux for state management in college React projects (familiarity only; not production or expert-level experience)
+- Built a college backend in C# / .NET using a microservices architecture (project experience; not production career depth)
 
 
 
@@ -125,6 +132,7 @@ Graduated 2020 · Caracas, Venezuela
 
 - **TypeScript / JavaScript:** Used across Avilatek, Terepaima, and Agroshow
 - **React ecosystem:** Next.js at Avilatek
+- **Redux:** College React projects only; workable familiarity, not production expertise
 - **Angular:** Terepaima administration portal
 - **Astro / Vite:** Agroshow frontend rebuild
 - **Tailwind CSS:** Avilatek, Agroshow, Terepaima
@@ -138,10 +146,13 @@ Graduated 2020 · Caracas, Venezuela
 
 - **Node.js / Nest.js:** Agroshow and Terepaima
 - **Python / FastAPI / LangChain:** RAG thesis and Agroshow AI features
+- **C# / .NET:** College project backend with microservices architecture (not production career depth)
 - **MongoDB:** RAG thesis and Agroshow
 - **PostgreSQL:** University coursework and project work
 - **GraphQL:** Avilatek
 - **REST API integration:** Terepaima custom API layers
+- **Work queues / retries:** Parallel PDF invoice generation and delivery at Terepaima
+- **react-pdf:** HTML-to-PDF invoice generation at Terepaima
 
 
 
@@ -149,8 +160,16 @@ Graduated 2020 · Caracas, Venezuela
 
 - **Cloudflare Workers / Vectorize / Workers AI:** RAG thesis and Agroshow
 - **AWS ECS:** Agroshow deployment
+- **AWS SES:** Invoice email delivery at Terepaima
 - **GitHub Actions:** Terepaima CI/CD
 - **Deployment, caching, and production troubleshooting:** Freelance ownership across client projects
+
+
+
+### Geospatial and mapping
+
+- **Mapbox:** Company location management on Agroshow
+- **Google Maps API:** College project with geospatial/map features
 
 
 
@@ -183,6 +202,8 @@ Listed on the CV or implied by stack breadth, but not yet backed by detailed pro
 
 - Docker
 - Jest (separate from Vitest/Playwright usage above)
+- Redux (college projects only; see Frontend skills — do not present as production mastery)
+- C# / .NET microservices (college project only; see Backend skills — do not present as production career depth)
 - Component library authorship beyond the named UI kits
 - Authentication and permissions systems (validation and workflow tooling are evidenced; dedicated auth/RBAC work is not yet documented here)
 

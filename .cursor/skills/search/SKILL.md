@@ -21,7 +21,7 @@ Read once at the start:
 - `profile/target.md` — location, target titles, deal-breakers (drives queries and the fit read).
 - `profile/profile.md` — the candidate's real skills (drives the fit read; never invent skills).
 
-Default search location is the home location in `profile/target.md` (currently `Berlin, Germany`); freehire uses the matching country code (`DE`).
+Default search scope follows `profile/target.md`: Europe-wide roles are in scope, with current home base `Berlin, Germany`. Prefer LinkedIn locations and freehire country codes that cover major European hubs (or Europe/EU-wide when the source allows). When the user gives a city or country focus, use that instead.
 
 ## Invariants
 
@@ -40,8 +40,10 @@ Derive 3–5 keyword queries from the target titles in `profile/target.md` (e.g.
 For each query, run the Discovery CLI (both sources by default):
 
 ```bash
-node scrapers/search.mjs --query "<query>" --location "Berlin, Germany" --country DE --jobage 14 --limit 20
+node scrapers/search.mjs --query "<query>" --location "Europe" --country DE --jobage 14 --limit 20
 ```
+
+Vary `--location` / `--country` across the run when useful (e.g. Berlin, Amsterdam, Lisbon, London, remote Europe) so Discovery covers the Europe-wide target. Keep total query volume low per the LinkedIn personal-use caveat below.
 
 Collect all `results` arrays into one pool. If a source reports an error in the `errors` field, note it and continue with whatever results returned. Do not fetch per-job detail pages by default — the snippet fields are enough for a fit read.
 

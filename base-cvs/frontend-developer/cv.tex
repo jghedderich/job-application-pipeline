@@ -1,0 +1,107 @@
+% !TEX program = pdflatex
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+\usepackage[left=0.75in,right=0.75in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{primary}{HTML}{0284c7}
+\titleformat{\section}{\large\bfseries\color{primary}}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt}{3pt}
+\setlist[itemize]{noitemsep,topsep=0pt,parsep=1pt,leftmargin=1.5em}
+\pagestyle{empty}
+
+\begin{document}
+
+% [HEADER]
+\noindent
+\begin{minipage}[m]{0.2\textwidth}
+    \includegraphics[width=\textwidth,height=\textwidth,keepaspectratio]{juan-photo-000.jpg}
+\end{minipage}%
+\begin{minipage}[m]{0.78\textwidth}
+    \raggedleft
+    {\Huge\textbf{Juan Guillermo Hedderich}} \\
+    \vspace{2pt}
+    {\color{primary}\large Frontend Developer | React, TypeScript \& Product UI} \\
+    \vspace{5pt}
+    \small
+    \faPassport\ \textbf{EU Citizen (Italian Passport)} \ | \ \faMapMarker*\ Berlin, Germany \textbullet\ Open to relocate across Europe \\
+    \faEnvelope\ \href{mailto:hi@juanhedderich.com}{hi@juanhedderich.com} \ | \
+    \faPhone\ +49 16095109681 \\
+    \faLinkedin\ \href{https://www.linkedin.com/in/juanhedderich/}{LinkedIn} \ | \
+    \faGithub\ \href{https://github.com/jghedderich}{GitHub} \ | \
+    \faLaptop\ \href{https://juanhedderich.com}{Portfolio}
+\end{minipage}
+
+\vspace{8pt}
+
+% [SUMMARY]
+\section{Professional Summary}
+Frontend developer with 3+ years building TypeScript product UIs in React, Next.js, Angular, and Astro. Strong at component architecture, performance, accessibility, and turning designs into production interfaces. Uses AI coding tools daily and validates output before shipping. Based in Berlin; ready to relocate anywhere in Europe at short notice.
+
+% [SKILLS]
+\section{Technical Skills}
+\begin{description}[font=\normalfont\bfseries,noitemsep,leftmargin=0pt,topsep=0pt]
+    \item[Frontend:] TypeScript, JavaScript, React, Next.js, Astro, Angular, TanStack Query, Tailwind CSS, shadcn, DaisyUI.
+    \item[UI \& Quality:] Component libraries, accessibility, information hierarchy, Playwright, Vitest, Karma.
+    \item[APIs \& Delivery:] REST APIs, Nest.js, GraphQL, Git, GitHub Actions, CI/CD.
+    \item[Languages:] Spanish (Native), English (C1), German (A2).
+\end{description}
+
+% [PROJECTS]
+\section{Featured Project}
+\textbf{Multi-tenant RAG Conversational Agent} | \textit{Graduation Thesis (built into Agroshow)} \hfill 2024--2025
+\begin{itemize}
+    \item Built AI agent product UI to monitor accuracy across \textbf{5,000+} data points and a human-in-the-loop operator dashboard.
+    \item Integrated with FastAPI, LangChain, MongoDB, and Cloudflare Workers AI inside a production directory platform.
+\end{itemize}
+
+% [EXPERIENCE]
+\section{Professional Experience}
+
+\textbf{Inmobiliaria Terepaima} | \textit{Software Engineer (Freelance)} \hfill Sep. 2025--Present
+\begin{itemize}
+    \item Built a central admin portal and polished UI components from raw datasets and workflows, cutting iterative feature time by \textbf{30\%}.
+    \item Shipped Angular, TypeScript, DaisyUI, and Tailwind interfaces backed by Nest.js API layers, improving team operational speed by \textbf{50\%}.
+\end{itemize}
+
+\vspace{3pt}
+
+\textbf{Agrotendencia / Agroshow} | \textit{Software Engineer (Freelance)} \hfill Feb. 2025--Aug. 2025
+\begin{itemize}
+    \item Led frontend redesign and data-layer refactor; cut page-load latency by \textbf{80\%} on heavy client-side datasets.
+    \item Rebuilt layouts with Astro, Vite, TanStack Query, and shadcn; applied accessibility for non-technical users and cut hosting costs by \textbf{90\%}.
+\end{itemize}
+
+\vspace{3pt}
+
+\textbf{Avilatek} | \textit{Frontend Engineer} \hfill Jun. 2023--Jan. 2025
+\begin{itemize}
+    \item Shipped Next.js e-commerce layouts and data-rich B2B dashboards with designers and PMs (+\textbf{25\%} engagement).
+    \item Added Playwright and Vitest coverage across shared component libraries, reducing interface bugs by \textbf{40\%}.
+\end{itemize}
+
+% [EDUCATION]
+\section{Education}
+\textbf{Universidad Católica Andrés Bello (UCAB)} \hfill Graduated 2025 \\
+\textit{B.S. in Computer Engineering} (Software Development Specialization) \hfill Caracas, Venezuela
+
+\vspace{3pt}
+
+\textbf{Colegio San Ignacio de Loyola} \hfill 2020 \\
+\textit{High School Diploma in Sciences} \hfill Caracas, Venezuela
+
+% [INTERESTS]
+\section{Interests}
+Swimming, cooking, and playing music.
+
+\end{document}

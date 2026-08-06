@@ -13,7 +13,7 @@ These preferences define fit. A role can match many skills and still score poorl
 - Problems I want to solve: Building usable software products, improving interfaces, shipping features in modern TypeScript-based stacks
 - Responsibilities I want more of: Full-stack product work in startups, frontend architecture, UI/UX-driven implementation, end-to-end ownership
 - Technologies or domains I want to use: TypeScript, React/Next.js, Astro, Angular, Node.js, Nest.js, Tailwind, modern frontend tooling, lightweight backend APIs, cloud deployment in familiar stacks
-- Growth direction: Start in dynamic startup environments where full-stack learning is high; longer term, move toward deep tech roles in Germany with a calmer engineering culture and stronger German proficiency
+- Growth direction: Start in dynamic startup environments across Europe where full-stack learning is high; longer term, deepen craft in modern web product roles, including deep tech when German proficiency allows
 
 ## Work I do not want
 
@@ -31,18 +31,18 @@ These preferences define fit. A role can match many skills and still score poorl
 ## Location and working model
 
 - Home location: Berlin, Germany
-- Acceptable locations: Berlin and remote-friendly EU roles
-- Remote preference: Remote or hybrid
-- Commute limit: Berlin-local roles acceptable; no relocation required
-- Relocation: Not required
-- Work authorization constraints: EU citizen (Italian passport), based in Germany
+- Acceptable locations: Anywhere in Europe (on-site, hybrid, or remote); EU and EEA roles preferred
+- Remote preference: Open to remote, hybrid, or on-site
+- Commute limit: Not applicable when relocating; Berlin-local roles remain fine
+- Relocation: Ready to relocate anywhere in Europe at short notice
+- Work authorization constraints: EU citizen (Italian passport); no visa sponsorship needed for EU employment
 
 ## Language and market fit
 
 - English: Strong working language (C1)
 - German: A2 and improving; not yet ready for roles that require fluent German as a daily working language
-- Long-term market goal: Improve German to access deep tech roles in Germany with a calmer engineering culture
-- Short-term market goal: Startup roles where English is workable and the stack matches the modern web toolchain
+- Long-term market goal: Improve German and keep options open across Europe, including deeper tech roles where language allows
+- Short-term market goal: Startup and product roles anywhere in Europe where English is workable and the stack matches the modern web toolchain
 
 ## Compensation
 
